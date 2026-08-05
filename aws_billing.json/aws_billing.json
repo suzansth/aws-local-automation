@@ -1,0 +1,6 @@
+[
+    {"service": "AmazonEC2", "region": "ap-northeast-1", "cost_usd": 450.50},
+    {"service": "AmazonS3", "region": "us-east-1", "cost_usd": 25.00},
+    {"service": "AmazonRDS", "region": "ap-northeast-1", "cost_usd": 890.00},
+    {"service": "AmazonCloudFront", "region": "eu-west-1", "cost_usd": 12.30}
+]
