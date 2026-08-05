@@ -1,0 +1,5 @@
+Bucket Name,Size (GB),Encryption Status,Cost Tier
+production-user-photos,450,True,Standard Cost
+developer-temp-logs,89,False,Standard Cost
+marketing-video-archive,2300,True,High Cost
+finance-invoice-backup,12,True,Standard Cost
